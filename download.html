@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#141e20">
+  <title>电讯之间 · 下载模型</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./viewer.css?v=language-1">
+  <script src="./locale.js?v=language-1"></script>
+  <style>
+    main { max-width: 36rem; margin: clamp(3rem, 14vh, 10rem) auto; padding: 0 1.5rem; }
+    header { padding-bottom: 1rem; border-bottom: 1px solid var(--rule); }
+    #exhibit { font: 1rem var(--serif); color: var(--gold); }
+    h1 { font: 500 clamp(2rem, 6vw, 3rem)/1.12 var(--serif); margin: 1.7rem 0 .6rem; }
+    #file { color: var(--muted); overflow-wrap: anywhere; font-size: .85rem; }
+    progress { width: 100%; height: .5rem; display: block; accent-color: var(--gold); margin: 1.6rem 0 1rem; }
+    #status { min-height: 1.6em; color: var(--text); }
+    .action { display: inline-flex; align-items: center; min-height: 44px; padding: .4rem 1rem; color: var(--ink); border: 1px solid var(--rule); background: var(--label); }
+    .action:hover { border-color: var(--gold); }
+  </style>
+</head>
+<body>
+  <main>
+    <header><a id="exhibit" href="./?lang=zh">电讯之间</a></header>
+    <h1 id="heading">下载三维模型</h1>
+    <p id="file"></p>
+    <progress id="progress" max="100" value="0" aria-labelledby="heading"></progress>
+    <p id="status" role="status" aria-live="polite"></p>
+    <a class="action" id="save" hidden></a>
+    <button class="action" id="retry" type="button" hidden></button>
+    <noscript><p>请启用 JavaScript 下载模型。 Enable JavaScript to download the model.</p></noscript>
+  </main>
+  <script src="./download.js"></script>
+</body>
+</html>

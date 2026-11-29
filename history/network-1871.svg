@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1040" viewBox="0 0 1000 1040">
+<rect width="1000" height="1040" fill="#ddcea8"/><rect x="27" y="27" width="946" height="986" fill="none" stroke="#8a7750" stroke-width="3"/><rect x="38" y="38" width="924" height="964" fill="none" stroke="#9e8c67"/>
+<g font-family="SimSun,Songti SC,serif" fill="#484d44"><text x="75" y="114" font-size="40">上海與國際電報</text><text x="75" y="162" font-size="26" letter-spacing="4">1871 · 節點關係示意</text><path d="M75 190H925" stroke="#968462"/>
+<g fill="none" stroke="#647e79" stroke-width="9"><path d="M340 494Q165 617 239 767"/><path d="M340 494Q520 540 745 360"/></g>
+<g fill="none" stroke="#9b8c6c" stroke-width="3" stroke-dasharray="10 10"><path d="M745 360V264H575"/><path d="M239 767V865H600"/></g>
+<g fill="#ddcea8" stroke="#4c615a" stroke-width="6"><circle cx="340" cy="494" r="17"/><circle cx="239" cy="767" r="13"/><circle cx="745" cy="360" r="13"/></g>
+<text x="370" y="482" font-size="49">上海</text><text x="701" y="322" font-size="42">長崎</text><text x="277" y="785" font-size="42">香港</text>
+<text x="100" y="592" font-size="27">滬港水線</text><text x="68" y="630" font-size="25">1871.4.18 開通</text><text x="500" y="589" font-size="27">滬崎水線</text><text x="500" y="627" font-size="25">1871.8 接至上海</text>
+<text x="350" y="249" font-size="24">北經日本、俄國相通</text><text x="350" y="851" font-size="24">南經香港與歐美相連</text>
+<path d="M75 915H925" stroke="#968462"/><text x="75" y="951" font-size="23">依《老上海的電信》重繪 · 非原圖</text><text x="75" y="983" font-size="21">非按比例 · 不表示海纜精確走向</text>
+</g></svg>

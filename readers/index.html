@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111e24">
+  <title>电讯之间 · 史料原件</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="exhibit.css?v=bilingual-1">
+  <script src="../locale.js?v=bilingual-1"></script>
+  <script defer src="codebook.js?v=bilingual-1"></script>
+  <script defer src="newspaper.js?v=bilingual-1"></script>
+  <script defer src="exhibit.js?v=bilingual-1"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to the source">跳到史料</a>
+  <header class="masthead">
+    <a class="brand" href="../" data-return-exhibit><strong data-en="Between the Wires">电讯之间</strong><span lang="en">Between the Wires</span></a>
+    <nav aria-label="展览空间" data-en-label="Exhibition">
+      <a href="../" data-return-exhibit data-en="Exhibit">返回展台</a><a href="#codebook" data-en="Codebook">查码室</a><a href="#newspaper" data-en="Newspaper">报馆</a>
+      <button class="reader-language" type="button" data-lang-switch>English</button>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <template id="network-sheet">
+    <section class="reader-layout network-reader" aria-labelledby="network-heading">
+      <figure class="folio">
+        <img class="folio-image" data-en-src="../history/network-1871-en.svg" src="../history/network-1871.svg" width="1000" height="1040" alt="1871 年电报线路关系示意。实线从上海分别通向香港和长崎。" data-en-alt="A diagram of the 1871 telegraph network. Solid lines connect Shanghai to Hong Kong and Nagasaki.">
+        <figcaption data-en="Solid lines show the two submarine cables. Dashed lines indicate onward connections.">实线标出沪港、沪崎水线，虚线表示更远的联络方向。</figcaption>
+      </figure>
+      <aside class="reader-aside">
+        <p class="eyebrow" data-en="Shanghai · Historical reconstruction">上海 · 据史料重绘</p>
+        <h2 class="reader-title" id="network-heading" data-en="Shanghai’s telegraph connections in 1871">1871 年国际电报线路</h2>
+        <p class="reader-copy" data-en="The Shanghai–Hong Kong submarine cable opened in April 1871. In August a second cable connected Shanghai with Nagasaki.">1871 年 4 月，上海至香港的电报水线开通。同年 8 月，通往长崎的水线接至上海。</p>
+        <p class="reader-copy" data-en="The cables connected the cities. To send a Chinese character over the wire, an operator still had to look up its number. The 1872 codebook shows how the two were paired.">线路接通了城市。要把一个汉字送上线路，发报人还得查出它的数码。旁边的《电报新书》留下了这样的字码对照。</p>
+        <a class="secondary" href="#codebook" data-en="Open the 1872 codebook">翻开 1872 年码本</a>
+        <p class="source"><span data-en="Diagram drawn for this exhibit from Zhu Zhengping’s account of telecommunications in old Shanghai. ">本项目据朱争平《老上海的电信》重绘，图中呈现节点关系。</span><a href="https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_14416.html" target="_blank" rel="noopener noreferrer" data-en="Read the source (in Chinese)">查看重绘依据</a></p>
+      </aside>
+    </section>
+  </template>
+  <noscript><p><a href="assets/codebook-1872.jpg">1872 · 码本 / Codebook scan</a>　<a href="assets/shenbao-n6.jpg">1919 · 申报 / Newspaper scan</a>　<a href="../history/network-1871-en.svg">1871 · Cable diagram (English)</a></p></noscript>
+</body>
+</html>

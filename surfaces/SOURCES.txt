@@ -1,0 +1,25 @@
+《电讯之间》三维展品 · 摄影材质来源
+
+下列 Poly Haven 材质由作者以 CC0 公开。展品使用 1K 色彩、切线空间法线与粗糙度图。家具和建筑的形制均为展陈复原，材质照片只用于表面质感。
+
+查码桌面  / bench      Wood Table Worn
+https://polyhaven.com/a/wood_table_worn
+摄影 Dimitrios Savva，处理 Rico Cilliers。
+
+木地板    / boards     Weathered Brown Planks
+https://polyhaven.com/a/weathered_brown_planks
+摄影 Dimitrios Savva，处理 Rico Cilliers。
+
+柱、梁及框料 / joinery  Wood Table 001
+https://polyhaven.com/a/wood_table_001
+摄影 Dimitrios Savva，处理 Rico Cilliers。展品调整木色，旋转纹理，并同步调整切线空间法线。
+
+右室墙面  / limewash   Plastered Wall
+https://polyhaven.com/a/plastered_wall
+作者 Amal Kumar。
+
+左室墙面  / plaster    Grey Plaster
+https://polyhaven.com/a/grey_plaster
+作者 Rob Tuytel。
+
+授权说明  https://polyhaven.com/license

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" width="1000" height="1040" viewBox="0 0 1000 1040" role="img" aria-labelledby="title desc">
+<title id="title">Shanghai and the international telegraph, 1871</title>
+<desc id="desc">Shanghai connects to Nagasaki and Hong Kong by submarine cable. Dashed lines indicate onward connections. This diagram is not to scale.</desc>
+<rect width="1000" height="1040" fill="#ddcea8"/><rect x="27" y="27" width="946" height="986" fill="none" stroke="#8a7750" stroke-width="3"/><rect x="38" y="38" width="924" height="964" fill="none" stroke="#9e8c67"/>
+<g font-family="Georgia,serif" fill="#484d44"><text x="75" y="114" font-size="40">Shanghai and the International Telegraph</text><text x="75" y="162" font-size="26" letter-spacing="2">1871 · Cable connections</text><path d="M75 190H925" stroke="#968462"/>
+<g fill="none" stroke="#647e79" stroke-width="9"><path d="M340 494Q165 617 239 767"/><path d="M340 494Q520 540 745 360"/></g>
+<g fill="none" stroke="#9b8c6c" stroke-width="3" stroke-dasharray="10 10"><path d="M745 360V264H575"/><path d="M239 767V865H600"/></g>
+<g fill="#ddcea8" stroke="#4c615a" stroke-width="6"><circle cx="340" cy="494" r="17"/><circle cx="239" cy="767" r="13"/><circle cx="745" cy="360" r="13"/></g>
+<text x="370" y="477" font-size="46">Shanghai</text><text x="680" y="323" font-size="40">Nagasaki</text><text x="271" y="785" font-size="40">Hong Kong</text>
+<text x="270" y="604" font-size="27">Hong Kong cable</text><text x="270" y="642" font-size="23">Opened 18 April 1871</text><text x="546" y="536" font-size="27">Nagasaki cable</text><text x="546" y="571" font-size="23">Connected in August 1871</text>
+<text x="315" y="247" font-size="24">North via Japan and Russia</text><text x="267" y="847" font-size="23">Via Hong Kong to Europe and the Americas</text>
+<path d="M75 915H925" stroke="#968462"/><text x="75" y="951" font-size="22">Exhibit reconstruction based on Zhu Zhengping’s history of Shanghai telecommunications.</text><text x="75" y="983" font-size="21">Schematic connections. Cable paths are not drawn to scale.</text>
+</g></svg>

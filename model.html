@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>电讯之间 · 街角展台</title>
+  <script>
+    const exhibit = new URL('./', location.href);
+    exhibit.search = location.search;
+    exhibit.hash = location.hash;
+    location.replace(exhibit.href);
+  </script>
+</head>
+<body><a href="./">进入电讯之间的街角展台</a></body>
+</html>

@@ -1,0 +1,46 @@
+{
+  "en": {
+    "filename": "between-the-wires-en.glb",
+    "bytes": 56479520,
+    "sha256": "ee0503c7efc06b827058ba7df1b330b57490c3ff4d7ab51deb6356f1bc2c19b2",
+    "parts": [
+      {
+        "path": "en-1-585510c0cfd4.bin",
+        "bytes": 18874368,
+        "sha256": "585510c0cfd4d6df5b0dffeb3e45df916e620ab04bbe3729e8e5381461e1a1e0"
+      },
+      {
+        "path": "en-2-02e6b498de0d.bin",
+        "bytes": 18874368,
+        "sha256": "02e6b498de0d23e22b3bd5254066b530648bfcbcbaf3fa2c44a4d69266b7f1bf"
+      },
+      {
+        "path": "en-3-be401607f3dd.bin",
+        "bytes": 18730784,
+        "sha256": "be401607f3ddf6dab1fffe1b1b79edc68a81de50a432dd000e8c0c57bf95af9e"
+      }
+    ]
+  },
+  "zh": {
+    "filename": "between-the-wires.glb",
+    "bytes": 56461660,
+    "sha256": "39167403f061fdec0af44373aa2dcb3d8bdac58ff9177c3c09bbc55585f22e1a",
+    "parts": [
+      {
+        "path": "zh-1-be2776d37f72.bin",
+        "bytes": 18874368,
+        "sha256": "be2776d37f7294dc1abb56aff3fd88dde55e40a742ea0e93c2afae4c9961bf12"
+      },
+      {
+        "path": "zh-2-fa7d3c18267e.bin",
+        "bytes": 18874368,
+        "sha256": "fa7d3c18267e08265b81117bfc2903d93e35fad7555f2341e18d65c98364c3db"
+      },
+      {
+        "path": "zh-3-0be3a83343ef.bin",
+        "bytes": 18712924,
+        "sha256": "0be3a83343ef8b4b7c88653065833900bbf5a9e61559d3ce3ab791a229dc6935"
+      }
+    ]
+  }
+}

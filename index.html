@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#131c1e">
+  <meta name="description" content="转动上海街角的电报与报馆展台，翻看 1872 年的《电报新书》和 1919 年的《申报》，从查码读到电文见报。" data-en-content="Explore a telegraph workshop and a newspaper office in Shanghai. Look up a character in an 1872 codebook and find a telegram in a 1919 issue of Shen Bao.">
+  <title data-en="Between the Wires · Shanghai in the Rain">电讯之间 · 雨夜街角</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./viewer.css?v=language-1">
+  <script src="./locale.js?v=language-1"></script>
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/controls/OrbitControls.js":"./vendor/OrbitControls.js"}}</script>
+</head>
+<body>
+  <a class="skip" href="#documents" data-en="Skip to primary sources">跳到史料原件</a>
+  <header class="mast">
+    <div class="identity"><h1 data-en="Between the Wires">电讯之间</h1><i lang="en">Between the Wires</i></div>
+    <div class="mast-actions">
+    <button type="button" class="language-switch" data-lang-switch hidden>English</button>
+    <a class="download" href="./download.html?lang=zh" data-en-href="./download.html?lang=en" target="_blank" rel="noopener" aria-label="下载三维模型（GLB）" data-en-label="Download the 3D model (GLB)">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      <span class="download-label" data-en="Download model">下载模型</span><small lang="en">GLB</small>
+    </a>
+    </div>
+  </header>
+  <main class="exhibition">
+    <section class="stage" aria-label="上海街角互动展台" data-en-label="Interactive Shanghai street exhibit">
+      <div id="viewport">
+        <picture class="initial-frame" aria-hidden="true">
+          <source media="(max-width:590px)" srcset="./street-preview-narrow.webp?v=layered-rain-1" data-en-srcset="./street-preview-narrow-en.webp?v=language-1">
+          <img src="./street-preview.webp?v=layered-rain-1" data-en-src="./street-preview-en.webp?v=language-1" alt="" width="983" height="688" fetchpriority="high">
+        </picture>
+        <p id="loading" role="status" data-initial-en="Loading the street exhibit…">正在载入街角展台…</p>
+        <noscript><p class="no-script">启用 JavaScript 可转动展台。下方有两份史料扫描。</p></noscript>
+      </div>
+      <div class="stage-tools" aria-label="展台视角" data-en-label="Exhibit views">
+        <div class="views" role="group" aria-label="选择机位" data-en-label="Camera views">
+          <button type="button" id="reset" aria-pressed="true" disabled data-en="Overview">全景</button>
+          <button type="button" data-work-view="workshop" aria-pressed="false" disabled data-en="Code desk">看查码台</button>
+          <button type="button" data-work-view="newsroom" aria-pressed="false" disabled data-en="Newsroom">看报馆</button>
+        </div>
+        <button type="button" id="roof" aria-pressed="false" disabled data-initial-en="Lift roof">揭开屋顶</button>
+      </div>
+      <p class="gesture" data-initial-en="Drag to look along the street. Scroll or pinch to zoom.">左右拖动沿街看，滚轮或双指缩放</p>
+      <div id="station-caption" class="station-caption" hidden>
+        <span class="station-label" role="status"></span>
+        <nav aria-label="当前工作台资料" data-en-label="Sources for this desk">
+          <a href="./readers/index.html#codebook" data-reader="codebook" data-en="Open codebook" hidden>翻开码本</a>
+          <a href="./readers/index.html#network" data-reader="network" data-en="View cable map" hidden>查看线路图</a>
+          <a href="./readers/index.html#newspaper" data-reader="newspaper" data-en="Read Shen Bao" hidden>翻开《申报》原页</a>
+        </nav>
+      </div>
+    </section>
+    <aside class="exhibit-label" aria-labelledby="story-title">
+      <div class="story">
+        <h2 id="story-title"><span data-en="From codebook">从汉字查码，</span><br><span data-en=" to newsprint">到电文见报。</span></h2>
+        <p data-en="At the lamplit desk, a telegraph operator finds four digits for a single Chinese character. In the newsroom, an editor prepares a dispatch for print.">在油灯下翻开码本，一个汉字有了四位数码。沿线看向另一张桌子，报馆把收到的电文编入报纸。</p>
+        <p class="place"><span id="exhibit-setting" data-initial-en="Shanghai street corner">上海街角</span><span class="timespan"><time>1872</time><span data-en="to">至</span><time>1919</time></span></p>
+      </div>
+      <section class="sources" id="documents" aria-labelledby="source-title" tabindex="-1">
+        <h3 id="source-title" data-en="Primary sources">史料原件</h3>
+        <a class="record" href="./readers/index.html#codebook" data-reader="codebook">
+          <img src="./readers/assets/book-upper-right.jpg" width="366" height="294" alt="">
+          <span class="record-copy"><small><time>1872</time><span data-en="Telegraph codebook">《电报新书》</span></small><strong data-en="Look up the code for Ding">在码本里查「丁」</strong></span>
+          <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M7 4l6 6-6 6"/></svg>
+        </a>
+        <a class="record" href="./readers/index.html#newspaper" data-reader="newspaper">
+          <img src="./readers/assets/paper-column.jpg" width="432" height="384" alt="">
+          <span class="record-copy"><small><time>1919</time><span data-en="Shen Bao, page 7">《申报》第七版</span></small><strong data-en="Find a telegram in the paper">在原报中找电文</strong></span>
+          <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M7 4l6 6-6 6"/></svg>
+        </a>
+        <p class="curator-note" data-en="The two rooms are set 47 years apart. The wire around the corner shows how the technology carried over from one era to the next.">两间工作室相隔 47 年。转角的接线象征电报技术的沿用。</p>
+        <p id="history-status" role="status"></p>
+        <noscript><p><a href="./readers/assets/codebook-1872.jpg">打开码本扫描</a>　<a href="./readers/assets/shenbao-n6.jpg">打开原报扫描</a></p></noscript>
+      </section>
+    </aside>
+  </main>
+  <dialog id="reader-dialog" aria-labelledby="reader-name">
+    <header><strong id="reader-name" data-initial-en="Primary sources">史料原件</strong>
+      <div class="reader-actions"><button type="button" class="language-switch" data-lang-switch hidden>English</button>
+        <button type="button" id="close-reader" data-en="Back to exhibit" autofocus>返回展台</button></div>
+    </header>
+    <iframe id="reader-frame" title="史料原件阅读器" data-en-title="Primary source reader"></iframe>
+  </dialog>
+  <script type="module" src="./viewer.js?v=language-1"></script>
+  <script src="./exhibit-language.js?v=language-1"></script>
+</body>
+</html>
